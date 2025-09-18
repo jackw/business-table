@@ -1,6 +1,6 @@
 import { dateTime, Field, LinkModel, SelectableValue } from '@grafana/data';
 import { selectors } from '@grafana/e2e-selectors';
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 import { TEST_IDS } from '@/constants';
 

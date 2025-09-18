@@ -10,7 +10,7 @@ import {
   TextArea,
 } from '@grafana/ui';
 import { NumberInput } from '@volkovlabs/components';
-import React, { ChangeEvent } from 'react';
+import { ChangeEvent } from 'react';
 
 import { TEST_IDS } from '@/constants';
 import { ColumnEditorType } from '@/types';

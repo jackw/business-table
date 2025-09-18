@@ -1,7 +1,7 @@
 import { css, cx } from '@emotion/css';
 import { DataLinksContextMenu, IconButton, useStyles2 } from '@grafana/ui';
 import { Cell, CellContext, flexRender, Row } from '@tanstack/react-table';
-import React, { useMemo } from 'react';
+import { useMemo } from 'react';
 
 import { nestedObjectEditorsRegistry } from '@/components';
 import { ACTIONS_COLUMN_ID, TEST_IDS } from '@/constants';

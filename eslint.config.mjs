@@ -3,6 +3,7 @@ import { defineConfig, globalIgnores } from 'eslint/config';
 import prettierConfig from 'eslint-config-prettier/flat';
 import grafanaConfig from '@grafana/eslint-config/flat.js';
 import eslintConfig from '@volkovlabs/eslint-config';
+import reactPlugin from 'eslint-plugin-react';
 
 /**
  * Config
@@ -11,6 +12,10 @@ export default defineConfig(
   ...grafanaConfig,
   eslintConfig,
   prettierConfig,
+  {
+    name: 'react/jsx-runtime-rules',
+    rules: reactPlugin.configs.flat['jsx-runtime'].rules,
+  },
   {
     languageOptions: {
       parser: tsParser,

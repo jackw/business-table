@@ -1,7 +1,7 @@
 import { getTemplateSrv } from '@grafana/runtime';
 import { Checkbox, useStyles2 } from '@grafana/ui';
 import { Header } from '@tanstack/react-table';
-import React, { useMemo } from 'react';
+import { useMemo } from 'react';
 
 import { ALL_VALUE_PARAMETER, TEST_IDS } from '@/constants';
 import { ColumnFilterMode, ColumnFilterType, ColumnFilterValue } from '@/types';

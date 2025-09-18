@@ -2,7 +2,7 @@ import { cx } from '@emotion/css';
 import { Icon, IconButton, Tag, Tooltip, useStyles2 } from '@grafana/ui';
 import { DragDropContext, Draggable, DraggingStyle, Droppable, DropResult, NotDraggingStyle } from '@hello-pangea/dnd';
 import { HeaderGroup, SortingState } from '@tanstack/react-table';
-import React, { useCallback } from 'react';
+import { useCallback } from 'react';
 
 import { TEST_IDS } from '@/constants';
 import {

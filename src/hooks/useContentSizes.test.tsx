@@ -1,6 +1,5 @@
 import { render, screen } from '@testing-library/react';
 import { createSelector, getJestSelectors } from '@volkovlabs/jest-selectors';
-import React from 'react';
 
 import { RowHighlightConfig, ScrollToRowPosition } from '@/types';
 import { createRowHighlightConfig, createToolbarOptions } from '@/utils';

@@ -1,5 +1,3 @@
-import React from 'react';
-
 const actual = jest.requireActual('@volkovlabs/components');
 
 /**

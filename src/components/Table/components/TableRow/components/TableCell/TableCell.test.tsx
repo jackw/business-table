@@ -10,7 +10,7 @@ import {
 } from '@tanstack/react-table';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { getJestSelectors } from '@volkovlabs/jest-selectors';
-import React, { act } from 'react';
+import { act } from 'react';
 
 import { nestedObjectEditorsRegistry } from '@/components';
 import { TEST_IDS } from '@/constants';

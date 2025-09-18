@@ -11,7 +11,7 @@ import {
 import { SelectableValue } from '@grafana/data';
 import { Menu, MenuItem, ToolbarButton, useTheme2 } from '@grafana/ui';
 import { FocusScope } from '@react-aria/focus';
-import React, { HTMLAttributes, useState } from 'react';
+import { HTMLAttributes, useState } from 'react';
 
 import { TEST_IDS } from '@/constants';
 

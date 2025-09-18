@@ -3,7 +3,7 @@ import { DataFrame, GrafanaTheme2 } from '@grafana/data';
 import { useStyles2, useTheme2 } from '@grafana/ui';
 import { Cell, CellContext, Column, Row } from '@tanstack/react-table';
 import { VirtualItem, Virtualizer } from '@tanstack/react-virtual';
-import React, { CSSProperties } from 'react';
+import { CSSProperties } from 'react';
 
 import { ACTIONS_COLUMN_ID, AGGREGATION_TYPES_WITH_DISPLAY_PROCESSOR, TEST_IDS } from '@/constants';
 import { CellType, ColumnAlignment, RowHighlightConfig } from '@/types';

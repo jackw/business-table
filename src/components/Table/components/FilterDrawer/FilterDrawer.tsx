@@ -1,7 +1,7 @@
 import { locationService } from '@grafana/runtime';
 import { Button, useStyles2 } from '@grafana/ui';
 import { Header } from '@tanstack/react-table';
-import React, { useCallback, useState } from 'react';
+import { useCallback, useState } from 'react';
 
 import { TEST_IDS } from '@/constants';
 import { ColumnFilterMode, ColumnFilterValue } from '@/types';

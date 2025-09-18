@@ -1,6 +1,6 @@
 import { Icon, Popover, useStyles2, useTheme2 } from '@grafana/ui';
 import { Header } from '@tanstack/react-table';
-import React, { useCallback, useRef, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 
 import { TEST_IDS } from '@/constants';
 import { ColumnFilterValue, ColumnHeaderFontSize } from '@/types';

@@ -1,7 +1,6 @@
 import { DataFrame, PanelData, toDataFrame } from '@grafana/data';
 import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { getJestSelectors } from '@volkovlabs/jest-selectors';
-import React from 'react';
 
 import { TEST_IDS } from '@/constants';
 import { ColumnEditorConfig, ColumnEditorType } from '@/types';

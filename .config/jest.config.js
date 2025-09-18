@@ -34,6 +34,11 @@ module.exports = {
             dynamicImport: true,
           },
         },
+        transform: {
+          react: {
+            runtime: 'automatic',
+          },
+        },
       },
     ],
   },

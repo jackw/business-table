@@ -1,5 +1,4 @@
 import { SelectableValue } from '@grafana/data';
-import React from 'react';
 
 export const ButtonSelect = ({ onChange, options, value, ...restProps }: any) => {
   return (
